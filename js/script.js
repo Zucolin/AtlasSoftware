@@ -17,7 +17,17 @@ whatsappButton.href =
 
 whatsappButton.target = "_blank";
 whatsappButton.rel = "noopener noreferrer";
+const whatsappButton = document.getElementById("whatsappButton");
 
+whatsappButton.addEventListener("click", function (event) {
+
+    event.preventDefault();
+
+    const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
+
+    window.open(url, "_blank", "noopener,noreferrer");
+
+});
 
 // ========================================
 // MENU PARA CELULARES

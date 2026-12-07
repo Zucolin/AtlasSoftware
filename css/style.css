@@ -863,3 +863,71 @@ a {
         font-size: 9px;
     }
 }
+/* ========================================
+   LOGO OFICIAL - ATLAS SOFTWARE
+======================================== */
+
+/* Logo do cabeçalho e rodapé */
+
+.brand-logo {
+    width: 155px;
+    height: 65px;
+    object-fit: contain;
+    display: block;
+}
+
+/* Logo da apresentação inicial */
+
+.visual-logo {
+    height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-logo {
+    width: 85%;
+    max-width: 250px;
+    max-height: 210px;
+    object-fit: contain;
+    filter: drop-shadow(0 0 20px rgba(22, 119, 255, 0.25));
+}
+
+/* Logo da seção Sobre nós */
+
+.about-symbol {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+.about-logo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 0 20px rgba(22, 119, 255, 0.25));
+}
+
+/* RESPONSIVIDADE DAS LOGOS */
+
+@media (max-width: 760px) {
+
+    .brand-logo {
+        width: 130px;
+        height: 55px;
+    }
+
+    .visual-logo {
+        height: 190px;
+    }
+
+    .hero-logo {
+        max-width: 220px;
+        max-height: 180px;
+    }
+
+    .about-logo {
+        max-width: 190px;
+    }
+}
